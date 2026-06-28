@@ -1,2 +1,10 @@
-# CodSoft-Java-Internship
-Java Development Internship Projects
+CodSoft Java Development Internship
+
+Task 1 - Number Game
+Task 2 - Student Grade Calculator
+Task 3 - ATM Interface
+Task 4 - Currency Converter
+Task 5 - Student Management System
+
+Language: Java
+IDE: VS Code
